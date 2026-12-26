@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.gameyayousef.english",
+      "sha256_cert_fingerprints": [
+        "BD:AF:AA:D4:B7:E1:D6:83:E5:4B:A9:1F:C7:0E:39:32:71:3E:FD:1D:1B:4F:70:EC:14:8A:23:37:D4:B7:DD:D7"
+      ]
+    }
+  }
+]
